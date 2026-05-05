@@ -1,0 +1,36 @@
+#main-menu{
+  background-color: rgba(12, 10, 37, 0.904);
+  min-width: 200px;
+  height: 100%;
+  color: white;
+}
+
+#main-menu nav{
+  margin: 15px 0;
+}
+
+#main-menu ul li{
+  color: white;
+  text-decoration: none;
+  list-style-type: none;
+  margin: 3px 0;
+  font-size: 14px;
+  transition: all 0.1s;
+}
+
+#main-menu ul li:hover{
+  background-color: rgb(53, 50, 94);
+  cursor: pointer;
+  transition: all 0.1s;
+}
+
+#main-menu ul li a{
+  display:flex;
+  flex: 1;
+  width: 100%;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  padding: 9px 0 9px 10px;
+  font-size: 11px;
+}

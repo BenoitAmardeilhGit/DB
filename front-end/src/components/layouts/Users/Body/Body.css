@@ -1,0 +1,59 @@
+.body-container {
+  flex: 1;
+  overflow: scroll;
+  min-width: 0;
+  min-height: 0;
+  border: 1px solid rgb(221, 221, 221);
+}
+
+.body-content {
+  min-width: max-content;
+}
+
+table{
+  min-width: max-content;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table thead{
+  background-color: rgb(233, 233, 233);
+  width: 100%;
+}
+
+table td,
+table th{
+  padding: 10px 12px;
+  font-size: 11px;
+  text-align: left;
+}
+
+table tbody tr{
+  transition: all 0.1s;
+}
+
+table tr:nth-child(2n){
+  background-color: rgb(238, 238, 238);
+}
+
+table tbody tr:hover{
+  background-color: rgb(230, 236, 255);
+  cursor: pointer;
+  transition: all 0.1s;
+}
+
+.active,
+.inactive{
+  padding: 2px 4px;
+  border-radius: 2px;
+  font-size: 11px;
+}
+
+.active{
+  color: rgba(0, 173, 0, 1);
+}
+
+.inactive{
+  color: rgba(255, 0, 0, 1);
+}
+

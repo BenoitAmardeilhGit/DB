@@ -1,0 +1,94 @@
+.header-menu{
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgb(233, 233, 233);
+  padding: 3px;
+}
+
+.header-menu nav{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.header-menu ul{
+  display: flex;
+}
+.header-menu .nav-info-user{
+  padding: 15px 0;
+}
+
+.header-menu .nav-info-user ul li{
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  width: 100%;
+  border: 1px solid rgb(180, 180, 180);
+  border-radius: 5px;
+  padding: 10px 10px;
+  margin: 0 5px;
+}
+
+.header-menu .nav-info-user ul p{
+  font-size: 13px;
+  text-align: left;
+}
+
+.header-menu .nav-info-user ul p:last-child{
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+.header-menu li{
+  list-style-type: none;
+}
+
+.header-menu .nav-menu{
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+.header-menu .nav-menu .menu-list li,
+.header-menu .nav-menu .menu-list p{
+  font-size: 9px;
+}
+
+.header-menu .nav-menu .menu-list li{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.header-menu .nav-menu .menu-list li{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgb(165, 165, 165);
+  border-radius: 3px;
+  padding: 4px 6px;
+  margin: 2px 5px;
+}
+
+.header-menu .nav-menu .menu-list li:hover{
+  cursor: pointer;
+}
+
+.header-menu .nav-menu .menu-list li svg{
+  width: 12px;
+  fill: black;
+  margin-right: 5px;
+}
+
+.header-menu .nav-menu .menu-research input,
+.header-menu .nav-menu .menu-research select{
+  padding: 3px;
+  margin-left: 10px;
+}
+
+.header-menu .nav-menu .menu-research input{
+  width: 250px;
+  padding-left: 10px;
+}

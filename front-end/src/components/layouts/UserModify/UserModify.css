@@ -1,0 +1,155 @@
+.container-information{
+  background-color: rgb(255, 255, 255);
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.container-information h1{
+  background-color: rgba(63, 124, 204, 0.2);
+  padding: 5px 10px;
+}
+
+.container-information .header-user{
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+.container-information .header-user div{
+  display: flex;
+  flex-direction: row;
+  padding: 10px 0;
+}
+
+.container-information .header-user div:last-child p{
+  font-size: 10px;
+  background-color: rgb(223, 223, 223);
+  padding: 3px 5px;
+}
+
+.container-information .header-user aside{
+  background-color: rgb(243, 243, 243);
+  border-radius: 2px;
+  display: flex;
+  flex-direction: row;
+  padding: 2px 5px;
+}
+
+.container-information .header-user p{
+  font-size: 12px;
+}
+
+.container-information .personnal-information,
+.container-information .contact-information{
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.container-information .contact-button{
+  display: flex;
+  justify-content: right;
+}
+
+.container-information .container{
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+}
+
+.container-information .container .box{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 10px;
+}
+
+.container-information .container .box div:first-child{
+  width: 120px;
+  text-align: right;
+}
+
+.container-information .container .box div:last-child{
+  width: 350px;
+}
+
+.container-information .container .box div label{
+  margin-right: 5px;
+  font-weight: bold;
+  font-size: 10px;
+}
+
+.container-information .container .box div input{
+  padding: 5px 8px;
+  width: 350px;
+}
+
+.container-information .contact-button button{
+  padding: 5px 10px;
+  margin-left: 10px;
+  border-radius: 3px;
+}
+
+.container-information .contact-button{
+  padding-right: 20px;
+}
+
+.container-information .contact-button .save{
+  border: 2px solid transparent;
+  background-color: orange;
+  transition: all 0.2s;
+}
+
+.container-information .contact-button .save:hover{
+  cursor: pointer;
+  background-color: transparent;
+  border: 2px solid orange;
+  color: orange;
+  transition: all 0.2s;
+}
+
+.container-information .contact-button .cancel{
+  border: 2px solid orange;
+  background-color: transparent;
+  color: orange;
+}
+
+.container-information .contact-button .cancel:hover{
+  cursor: pointer;
+}
+
+
+
+.error-message{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+}
+
+.error-message p:nth-child(1){
+  font-size: 125px;
+}
+
+.error-message p:nth-child(2){
+  font-size: 25px;
+}
+
+.error-message p:nth-child(3){
+  font-size: 15px;
+  background-color: black;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+.error-message p:nth-child(3):hover{
+  font-size: 15px;
+  background-color: rgb(68, 68, 68);
+  color: white;
+  cursor: pointer;
+}
